@@ -1,0 +1,2 @@
+# Deep-Learning-Enabled-Personal-Fitness-Coaching-with-Motion-Feedback-and-Goal-Optimization
+A smart fitness system that use Deep Learning to track body movements and provide real-time feedback during workouts. It analyzes posture using computer vision and suggests corrections to improve exercise form and prevent injuries. The system also personalizes workout plans based on user goals and continuously optimizes them using performance data.
